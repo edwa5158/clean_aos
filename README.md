@@ -34,7 +34,7 @@ army_builder/
 ├── domain/       # entities: Unit, Regiment, Army. Invariants live here.
 ├── use_cases/    # one function per business action; repos passed in
 ├── serializers/  # JSONEncoder subclasses; domain → JSON at the boundary
-└── repository/   # MemRepo, JsonRepo — storage in, domain objects out
+└── repository/   # JsonRepo — storage in, domain objects out
 tests/            # mirrors the package layout, plus tests/architecture/
 ```
 
