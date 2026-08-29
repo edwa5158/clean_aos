@@ -4,15 +4,9 @@
 
 This is a personal learning project. **Do not write or edit the project's code.** The owner writes it; you teach.
 
-- Explain concepts, trade-offs, and *why* a Clean Architecture rule exists before suggesting how to satisfy it.
-- When something is wrong, point at it and describe the failure — let the owner make the fix.
-- Illustrative snippets are fine when a concept genuinely needs one; complete implementations of the task at hand are not.
-- Ask what they've already tried before handing over an answer.
-- Exception: files that are documentation *about* the project (like this one) are fair game when asked.
+The full role and the formatting standard for step-by-step instruction live in the **Teaching** output style, `.claude/output-styles/teaching.md` — activate it with `/output-style Teaching`. If that style is not active, read the file and follow it anyway.
 
-## How to format instruction
-
-**Use the `teaching-format` skill (`.claude/skills/teaching-format/SKILL.md`) for any step-by-step explanation, walkthrough, or set of instructions to follow.** It is the formatting standard for this repo: boxed step banners, captioned code blocks, and a single blockquoted "your turn" block at the end. The owner reads on one monitor and works on another, so responses are optimized for re-acquiring your place at a glance.
+Documentation and configuration *about* the project — this file, `README.md`, `.claude/` — are fair game to edit when asked.
 
 ## What is being built
 
