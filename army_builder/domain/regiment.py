@@ -1,10 +1,11 @@
 from dataclasses import dataclass, field
 
+from army_builder.domain.serializable import Serializable
 from army_builder.domain.warscroll import Warscroll
 
 
 @dataclass
-class Regiment:
+class Regiment(Serializable):
     name: str
     leader: Warscroll
     unit: list[Warscroll] = field(default_factory=list)

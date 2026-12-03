@@ -4,11 +4,12 @@ import dataclasses
 import uuid
 from dataclasses import dataclass
 
+from army_builder.domain.serializable import Serializable
 from army_builder.domain.warscroll import Warscroll
 
 
 @dataclass
-class Unit:
+class Unit(Serializable):
     code: uuid.UUID
     warscroll: Warscroll
 

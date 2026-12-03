@@ -1,5 +1,5 @@
-import os
 import json
+import os
 from pathlib import Path
 
 from army_builder.domain.warscroll import Warscroll
@@ -16,7 +16,7 @@ class JsonRepo:
     def _save_warscrolls(self, warscrolls: list[Warscroll]):
         warscrolls_dicts: list[dict] = [ws.to_dict() for ws in warscrolls]
 
-        tmp_path = Path(self._warscrolls_store).with_suffix("json.tmp")              
+        tmp_path = Path(self._warscrolls_store).with_suffix("json.tmp")
         with open(tmp_path) as f:
             json.dump(warscrolls_dicts, f)
             f.flush()
